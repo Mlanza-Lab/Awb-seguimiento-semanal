@@ -1,0 +1,184 @@
+/* ===== general ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* ===== cabecera fija ===== */
+header {
+  /* fija: se queda en pantalla aunque se haga scroll */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #3b1a5e;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  padding-top: 20px;
+  font-size: 24px;
+}
+
+/* === menu izquierdo ==== */
+nav {
+  /* fijo a la izquierda, debajo de la cabecera */
+  position: fixed;
+  top: 90px;
+  left: 10px;
+  width: 180px;
+}
+
+nav ul {
+  /* quita las viñetas de la lista */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  /* el enlace ocupa todo el ancho, asi el fondo del hover se ve entero */
+  display: block;
+  padding: 10px;
+  color: red;
+  /* sin subrayado cuando el raton no esta encima */
+  text-decoration: none;
+}
+
+/* hover: al pasar el raton se colorea el fondo y se subraya */
+nav a:hover {
+  background-color: yellow;
+  color: black;
+  text-decoration: underline;
+}
+
+/* === contenido principal === */
+main {
+  /* margenes para dejar sitio al menu, a la cabecera y al pie fijos */
+  margin-left: 210px;
+  margin-top: 90px;
+  margin-bottom: 90px;
+  margin-right: 10px;
+}
+
+/* ==== las tres cajas con flexbox === */
+.cajas {
+  /* flexbox: pone las cajas en fila */
+  display: flex;
+  gap: 10px;
+}
+
+.caja {
+  /* flexbox en columna: asi el pie se puede bajar al final de la caja */
+  display: flex;
+  flex-direction: column;
+  /* las tres cajas miden lo mismo */
+  flex: 1;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 5px;
+}
+
+.caja img {
+  /* la imagen se adapta a la caja sin deformarse y queda centrada */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.pie-caja {
+  /* margin-top auto empuja el pie al final de la caja */
+  margin-top: auto;
+  /* centrar texto*/
+  text-align: center;
+  border-top: 1px solid gray;
+  padding-top: 8px;
+}
+
+/* ==== tabla ==== */
+table {
+  /* une los bordes de las celdas */
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+
+th, td {
+  border: 1px solid gray;
+  padding: 4px;
+  text-align: center;
+}
+
+/* dias de la semana */
+th {
+  background-color: blue;
+  color: white;
+}
+
+/* resto de celdas */
+td {
+  background-color: black;
+  color: white;
+}
+
+/* primera columna destacada (coros y 20:00) */
+td:first-child {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+}
+
+/* pie de tabla: la celda con colspan 5 */
+td.combinada {
+  background-color: yellow;
+  color: red;
+  font-weight: normal;
+}
+
+/* == pie fijo con gradiente == */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  /* gradiente lineal de izquierda a derecha */
+  background: linear-gradient(to right, #3b1a5e, #d6336c, #f4b400);
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  padding-top: 25px;
+  font-weight: bold;
+}
+
+/* ===== responsive: moviles (768px o menos) ===== */
+@media (max-width: 768px) {
+  nav {
+    /* el menu deja de ser fijo y pasa encima del contenido */
+    position: static;
+    width: auto;
+    margin: 80px 10px 0 10px;
+  }
+
+  main {
+    margin-left: 10px;
+    margin-top: 10px;
+  }
+
+  .cajas {
+    /* las cajas pasan a una sola columna */
+    flex-direction: column;
+  }
+}

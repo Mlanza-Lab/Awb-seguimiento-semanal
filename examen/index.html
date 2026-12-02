@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- idioma de la pagina: español -->
+<html lang="es">
+<head>
+ <!-- para que se vean bien las tildes y la ñ -->
+ <meta charset="utf-8">
+ <!-- hace que la pagina se adapte a la pantalla del movil -->
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <!-- enlace a la hoja de estilos de la carpeta css -->
+ <link rel="stylesheet" href="css/estilos.css">
+ <title>Carnaval de Cádiz - Examen AW</title>
+</head>
+<body>
+
+<!-- cabecera fija: texto centrado con el nombre completo -->
+<header>
+ <h1>Examen AW -- Mario Lanza</h1>
+</header>
+
+<!-- menu de navegacion de la izquierda -->
+<nav>
+ <!-- lista desordenada con los enlaces -->
+ <ul>
+  <!-- enlace a informacion del carnaval de cadiz -->
+  <li><a href="https://es.wikipedia.org/wiki/Carnaval_de_C%C3%A1diz">Carnaval Cádiz</a></li>
+  <!-- enlace a google -->
+  <li><a href="https://www.google.com">Google</a></li>
+  <!-- enlace a la carpeta compartida de google drive con las practicas -->
+  <li><a href="https://drive.google.com/drive/folders/1c03nCtcYS_vsLVK_VJkRXEtUseFie3ox?usp=sharing">Mi Google Drive</a></li>
+  <!-- enlace a la segunda pagina del proyecto -->
+  <li><a href="agrupaciones.html">Agrupaciones (2.ª web)</a></li>
+ </ul>
+</nav>
+
+<!-- contenido principal, a la derecha del menu -->
+<main>
+ <!-- contenedor de las tres cajas, se alinean con flexbox -->
+ <div class="cajas">
+
+  <!-- caja izquierda: texto informativo y pie -->
+  <section class="caja">
+   <h2>El Carnaval</h2>
+   <p>El Carnaval de Cádiz es una fiesta con música, humor y crítica social. Se celebra cada febrero y llena de coplas teatros y calles.</p>
+   <p>Los grupos se dividen en chirigotas, comparsas, coros y cuartetos. Compiten en el Gran Teatro Falla.</p>
+   <!-- pie de la caja 1 -->
+   <p class="pie-caja">Pie de caja 1</p>
+  </section>
+
+  <!-- caja central: imagen centrada y pie -->
+  <section class="caja">
+   <h2>El teatro</h2>
+   <!-- imagen de la carpeta img, con texto alternativo -->
+   <img src="img/teatro_falla.jpg" alt="Gran Teatro Falla de Cádiz">
+   <!-- pie de la caja 2 -->
+   <p class="pie-caja">Gran Teatro Falla</p>
+  </section>
+
+  <!-- caja derecha: tabla y pie -->
+  <section class="caja">
+   <h2>Tablas</h2>
+   <!-- tabla de 5 columnas (lunes a viernes) y 4 filas -->
+   <table>
+    <!-- fila 1: dias de la semana -->
+    <tr>
+     <th>Lunes</th>
+     <th>Martes</th>
+     <th>Miércoles</th>
+     <th>Jueves</th>
+     <th>Viernes</th>
+    </tr>
+    <!-- fila 2: modalidad de cada dia -->
+    <tr>
+     <td>Coros</td>
+     <td>Comparsas</td>
+     <td>Chirigotas</td>
+     <td>Cuartetos</td>
+     <td>Final</td>
+    </tr>
+    <!-- fila 3: hora de cada dia -->
+    <tr>
+     <td>20:00</td>
+     <td>20:30</td>
+     <td>20:30</td>
+     <td>21:00</td>
+     <td>22:00</td>
+    </tr>
+    <!-- fila 4: una sola celda que ocupa las 5 columnas (colspan) -->
+    <tr>
+     <td class="combinada" colspan="5">Pie de tabla combinado</td>
+    </tr>
+   </table>
+   <!-- pie de la caja 3 -->
+   <p class="pie-caja">Pie de caja 3</p>
+  </section>
+
+ </div>
+</main>
+
+<!-- pie fijo con gradiente lineal -->
+<footer>
+ <p>Examen AW -- Carnaval de Cádiz</p>
+</footer>
+
+</body>
+</html>
