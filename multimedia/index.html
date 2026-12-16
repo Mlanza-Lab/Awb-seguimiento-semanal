@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi página multimedia</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Mi página multimedia</h1>
+    <nav>
+      <a href="#youtube">YouTube</a>
+      <a href="#audio">Audio MP3</a>
+      <a href="#video">Vídeo MP4</a>
+      <a href="#galeria">Imágenes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="youtube">
+      <h2>Vídeo de YouTube</h2>
+      <!-- Para cambiar el vídeo, sustituye aqz-KE-bpKQ por el ID del tuyo -->
+      <iframe src="https://www.youtube.com/shorts/UAUzLDvISTw" title="Vídeo de YouTube"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      <p><a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ" target="_blank">Ver en YouTube</a></p>
+    </section>
+
+    <section id="audio">
+      <h2>Audio MP3</h2>
+      <audio controls src="mp3/audio.mp3">Tu navegador no admite audio.</audio>
+    </section>
+
+    <section id="video">
+      <h2>Vídeo MP4</h2>
+      <video controls src="mp4/video.mp4">Tu navegador no admite vídeo.</video>
+    </section>
+
+    <section id="galeria">
+      <h2>Imágenes rotativas</h2>
+      <img id="foto" src="img/foto1.svg" alt="Imagen 1">
+      <div class="botones">
+        <button id="anterior">Anterior</button>
+        <button id="pausa">Pausar</button>
+        <button id="siguiente">Siguiente</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
