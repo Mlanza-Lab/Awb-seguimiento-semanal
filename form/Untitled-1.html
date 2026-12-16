@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>Formulario de contacto</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="nombre">Nombre:</label><br>
+      <input type="text" id="nombre" name="nombre">
+    </p>
+    <p>
+      <label for="correo">Correo:</label><br>
+      <input type="email" id="correo" name="correo">
+    </p>
+    <p>
+      <label for="telefono">Teléfono:</label><br>
+      <input type="tel" id="telefono" name="telefono">
+    </p>
+    <p>
+      <label for="fecha">Fecha de nacimiento:</label><br>
+      <input type="date" id="fecha" name="fecha">
+    </p>
+    <p>
+      Sexo:<br>
+      <input type="radio" id="h" name="sexo" value="hombre"> <label for="h">Hombre</label>
+      <input type="radio" id="m" name="sexo" value="mujer"> <label for="m">Mujer</label>
+    </p>
+    <p>
+      Aficiones:<br>
+      <input type="checkbox" id="musica" name="aficiones" value="musica"> <label for="musica">Música</label>
+      <input type="checkbox" id="deporte" name="aficiones" value="deporte"> <label for="deporte">Deporte</label>
+    </p>
+    <p>
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+    </p>
+    <p>
+      <input type="submit" value="Enviar">
+    </p>
+  </form>
+
+</body>
+</html>

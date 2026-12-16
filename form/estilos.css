@@ -1,0 +1,31 @@
+body {
+  font-family: Verdana, sans-serif;
+  background-color: lightcyan;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+}
+
+form {
+  width: 350px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid darkblue;
+  border-radius: 10px;
+}
+
+label {
+  color: darkblue;
+  font-weight: bold;
+}
+
+input[type="submit"] {
+  background-color: darkblue;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 5px;
+}
